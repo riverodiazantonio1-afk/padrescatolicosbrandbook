@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<script src="image-slot.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:#F4EEE0;-webkit-font-smoothing:antialiased;}
+::selection{background:#A88B4E;color:#1A2230;}
+.gr{position:relative;}
+.gr:after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");mix-blend-mode:overlay;opacity:0.45;pointer-events:none;}
+a{color:inherit;text-decoration:none;}
+.nl{transition:color .2s;}
+.nl:hover{color:#A88B4E;}
+</style>
+</helmet>
+<div style="font-family:'Public Sans',sans-serif;color:#23272E;background:#F4EEE0;">
+
+  <!-- ============== NAV ============== -->
+  <nav style="position:sticky;top:0;z-index:50;background:rgba(244,238,224,0.88);backdrop-filter:blur(10px);border-bottom:1px solid #DDD2BB;">
+    <div style="max-width:1240px;margin:0 auto;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+      <a href="#top" style="display:flex;align-items:center;gap:12px;">
+        <svg viewBox="0 0 120 120" width="30" height="30" fill="none" stroke="#1A2230" stroke-width="5" stroke-linecap="round">
+          <circle cx="60" cy="60" r="52"></circle><path d="M60 64 C56 50 57 38 60 27 C63 38 64 50 60 64"></path><path d="M60 64 C51 57 43 49 38 40 C46 45 55 54 60 64"></path><path d="M60 64 C69 57 77 49 82 40 C74 45 65 54 60 64"></path><path d="M60 64 V99"></path><path d="M60 80 C53 78 48 73 46 66 C53 68 58 73 60 80"></path><path d="M60 89 C67 87 72 82 74 75 C67 77 62 82 60 89"></path>
+        </svg>
+        <span style="font-family:'Marcellus',serif;font-size:17px;letter-spacing:0.12em;text-transform:uppercase;color:#1A2230;">Padres Católicos</span>
+      </a>
+      <div style="display:flex;gap:30px;font-size:12.5px;letter-spacing:0.14em;text-transform:uppercase;font-weight:500;color:#5A5440;">
+        <a href="#identidad" class="nl">Identidad</a>
+        <a href="#voz" class="nl">Voz</a>
+        <a href="#logo" class="nl">Logo</a>
+        <a href="#color" class="nl">Color</a>
+        <a href="#tipografia" class="nl">Tipografía</a>
+        <a href="#imagenes" class="nl">Imágenes</a>
+        <a href="#ux" class="nl">Portal</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============== HERO ============== -->
+  <header id="top" class="gr" style="background:linear-gradient(168deg,#1F2738 0%,#161D2B 55%,#1B2418 100%);color:#EDE6D6;padding:120px 40px 130px;overflow:hidden;position:relative;">
+    
+    <div style="max-width:1000px;margin:0 auto;text-align:center;position:relative;z-index:1;">
+      <svg viewBox="0 0 120 120" width="74" height="74" fill="none" stroke="#C9A85E" stroke-width="3.4" stroke-linecap="round" style="margin-bottom:34px;">
+        <circle cx="60" cy="60" r="52"></circle><path d="M60 64 C56 50 57 38 60 27 C63 38 64 50 60 64"></path><path d="M60 64 C51 57 43 49 38 40 C46 45 55 54 60 64"></path><path d="M60 64 C69 57 77 49 82 40 C74 45 65 54 60 64"></path><path d="M60 64 V99"></path><path d="M60 80 C53 78 48 73 46 66 C53 68 58 73 60 80"></path><path d="M60 89 C67 87 72 82 74 75 C67 77 62 82 60 89"></path>
+      </svg>
+      <div style="font-size:12px;letter-spacing:0.4em;text-transform:uppercase;color:#9DA68C;font-weight:600;margin-bottom:26px;">Asociación de Padres Católicos · Manual de marca</div>
+      <h1 style="font-family:'Marcellus',serif;font-size:76px;line-height:1.04;letter-spacing:0.01em;color:#F4EFE2;font-weight:400;">Cristo en el centro<br>del hogar</h1>
+      <p style="font-family:'EB Garamond',serif;font-style:italic;font-size:25px;line-height:1.55;color:#D8C99E;max-width:680px;margin:30px auto 0;">Un portal católico donde los padres encuentran esperanza, sistema, formación y fe — para configurar su vida, y la de su familia, con Jesucristo.</p>
+      <div style="display:flex;gap:14px;justify-content:center;margin-top:46px;flex-wrap:wrap;">
+        <span style="font-size:11.5px;letter-spacing:0.22em;text-transform:uppercase;color:#9DA68C;font-weight:600;border:1px solid rgba(157,166,140,0.4);border-radius:40px;padding:9px 18px;">Lumen · Tradición Viva</span>
+        <span style="font-size:11.5px;letter-spacing:0.22em;text-transform:uppercase;color:#9DA68C;font-weight:600;border:1px solid rgba(157,166,140,0.4);border-radius:40px;padding:9px 18px;">Versión 1.0 · 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============== CONCEPTO / ÍNDICE ============== -->
+  <section style="max-width:1240px;margin:0 auto;padding:96px 40px 40px;">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;">
+      <div>
+        <div style="font-size:12px;letter-spacing:0.3em;text-transform:uppercase;color:#A88B4E;font-weight:600;margin-bottom:18px;">El concepto</div>
+        <h2 style="font-family:'Marcellus',serif;font-size:42px;line-height:1.12;color:#1A2230;">Una biblioteca viva<br>para la familia cristiana</h2>
+      </div>
+      <div style="font-size:17px;line-height:1.75;color:#3A3D44;">
+        <p style="margin-bottom:18px;">Este manual define cómo se ve, suena y se comporta <b>Padres Católicos</b>: un ecosistema digital premium, cálido y riguroso, lejos de las plataformas educativas frías o corporativas.</p>
+        <p>Todo nace de una convicción: el hogar es la <b>iglesia doméstica</b>, y lo que las familias necesitan no es solo contenido, sino a <b>Cristo en el centro</b>. La marca existe para acompañar ese camino con belleza, fidelidad y método.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 01 · IDENTIDAD VERBAL ============== -->
+  <section id="identidad" style="scroll-margin-top:84px;max-width:1240px;margin:0 auto;padding:80px 40px;">
+    <div style="display:flex;align-items:baseline;gap:18px;border-bottom:1px solid #DDD2BB;padding-bottom:22px;margin-bottom:56px;">
+      <span style="font-family:'Marcellus',serif;font-size:22px;color:#A88B4E;">01</span>
+      <h2 style="font-family:'Marcellus',serif;font-size:34px;color:#1A2230;letter-spacing:0.02em;">Identidad verbal y discurso</h2>
+    </div>
+
+    <!-- Propósito -->
+    <div style="display:grid;grid-template-columns:300px 1fr;gap:56px;margin-bottom:72px;">
+      <div style="font-size:12px;letter-spacing:0.24em;text-transform:uppercase;color:#A88B4E;font-weight:600;padding-top:8px;">Propósito</div>
+      <div>
+        <p style="font-family:'EB Garamond',serif;font-size:30px;line-height:1.4;color:#1A2230;">Ayudar a los padres a poner a Cristo en el centro del hogar y, desde Él, <span style="color:#5E6B4A;font-style:italic;">configurar toda la vida familiar</span>: la fe, la educación, la lectura, el descanso y la esperanza.</p>
+      </div>
+    </div>
+
+    <!-- Manifiesto -->
+    <div class="gr" style="background:#1A2230;color:#E7E0CF;border-radius:14px;padding:64px 60px;margin-bottom:72px;position:relative;overflow:hidden;">
+      <div style="position:absolute;top:40px;right:54px;opacity:0.16;">
+        <svg viewBox="0 0 120 120" width="150" height="150" fill="none" stroke="#C9A85E" stroke-width="3" stroke-linecap="round"><circle cx="60" cy="60" r="52"></circle><path d="M60 64 C56 50 57 38 60 27 C63 38 64 50 60 64"></path><path d="M60 64 C51 57 43 49 38 40 C46 45 55 54 60 64"></path><path d="M60 64 C69 57 77 49 82 40 C74 45 65 54 60 64"></path><path d="M60 64 V99"></path><path d="M60 80 C53 78 48 73 46 66 C53 68 58 73 60 80"></path><path d="M60 89 C67 87 72 82 74 75 C67 77 62 82 60 89"></path></svg>
+      </div>
+      <div style="position:relative;z-index:1;max-width:760px;">
+        <div style="font-size:12px;letter-spacing:0.3em;text-transform:uppercase;color:#9DA68C;font-weight:600;margin-bottom:24px;">Manifiesto de la plataforma</div>
+        <p style="font-family:'EB Garamond',serif;font-size:23px;line-height:1.6;margin-bottom:20px;color:#F1EAD8;">Creemos que cada hogar está llamado a ser una pequeña iglesia: un lugar donde se reza, se lee, se conversa y se aprende a amar.</p>
+        <p style="font-size:16.5px;line-height:1.8;color:#C9C3B2;margin-bottom:16px;">Sabemos que educar hoy es difícil. Las pantallas, la prisa y el ruido cultural cansan a los padres y desdibujan la fe. Por eso no ofrecemos consignas ni más ruido, sino un camino: formación seria, lectura buena, oración sencilla y belleza que atrae.</p>
+        <p style="font-size:16.5px;line-height:1.8;color:#C9C3B2;">Porque lo que cambia un corazón —y una familia— no es una técnica, sino un encuentro con Cristo. Nuestra tarea es acercarlo, con rigor y ternura, a la vida cotidiana del hogar.</p>
+      </div>
+    </div>
+
+    <!-- Cómo configurar la vida con Cristo: diagrama -->
+    <div style="text-align:center;margin-bottom:30px;">
+      <div style="font-size:12px;letter-spacing:0.24em;text-transform:uppercase;color:#A88B4E;font-weight:600;margin-bottom:10px;">¿Cómo se configura la vida con Cristo?</div>
+      <h3 style="font-family:'Marcellus',serif;font-size:28px;color:#1A2230;">Cuatro pilares, un solo centro</h3>
+    </div>
+    <div style="display:flex;justify-content:center;margin-bottom:24px;">
+      <div style="position:relative;width:560px;height:480px;">
+        <!-- center -->
+        <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:200px;height:200px;border-radius:50%;border:1.5px solid #A88B4E;background:#FBF6EA;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(168,139,78,0.08);">
+          <svg viewBox="0 0 120 120" width="50" height="50" fill="none" stroke="#1A2230" stroke-width="3.6" stroke-linecap="round" style="margin-bottom:8px;"><circle cx="60" cy="60" r="52"></circle><path d="M60 64 C56 50 57 38 60 27 C63 38 64 50 60 64"></path><path d="M60 64 C51 57 43 49 38 40 C46 45 55 54 60 64"></path><path d="M60 64 C69 57 77 49 82 40 C74 45 65 54 60 64"></path><path d="M60 64 V99"></path><path d="M60 80 C53 78 48 73 46 66 C53 68 58 73 60 80"></path><path d="M60 89 C67 87 72 82 74 75 C67 77 62 82 60 89"></path></svg>
+          <span style="font-family:'Marcellus',serif;font-size:19px;letter-spacing:0.08em;color:#1A2230;text-transform:uppercase;">Cristo</span>
+          <span style="font-size:10.5px;letter-spacing:0.2em;text-transform:uppercase;color:#8A7F62;font-weight:600;">En el centro</span>
+        </div>
+        <!-- spokes -->
+        <div style="position:absolute;left:50%;top:40px;transform:translateX(-50%);width:1px;height:90px;background:#CDBF9F;"></div>
+        <div style="position:absolute;left:50%;bottom:40px;transform:translateX(-50%);width:1px;height:90px;background:#CDBF9F;"></div>
+        <div style="position:absolute;top:50%;left:40px;transform:translateY(-50%);height:1px;width:130px;background:#CDBF9F;"></div>
+        <div style="position:absolute;top:50%;right:40px;transform:translateY(-50%);height:1px;width:130px;background:#CDBF9F;"></div>
+        <!-- labels -->
+        <div style="position:absolute;left:50%;top:0;transform:translateX(-50%);text-align:center;width:200px;">
+          <div style="font-family:'Marcellus',serif;font-size:19px;color:#5E6B4A;">Esperanza</div>
+          <div style="font-size:13px;color:#6B6450;margin-top:3px;">Mirada confiada, no derrotista</div>
+        </div>
+        <div style="position:absolute;left:50%;bottom:0;transform:translateX(-50%);text-align:center;width:200px;">
+          <div style="font-family:'Marcellus',serif;font-size:19px;color:#5E6B4A;">Fe</div>
+          <div style="font-size:13px;color:#6B6450;margin-top:3px;">Vida arraigada en Cristo</div>
+        </div>
+        <div style="position:absolute;top:50%;left:-10px;transform:translateY(-50%);text-align:left;width:150px;">
+          <div style="font-family:'Marcellus',serif;font-size:19px;color:#5E6B4A;">Sistema</div>
+          <div style="font-size:13px;color:#6B6450;margin-top:3px;">Un método, no el azar</div>
+        </div>
+        <div style="position:absolute;top:50%;right:-10px;transform:translateY(-50%);text-align:right;width:150px;">
+          <div style="font-family:'Marcellus',serif;font-size:19px;color:#5E6B4A;">Formación</div>
+          <div style="font-size:13px;color:#6B6450;margin-top:3px;">Seria, bella y práctica</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Taglines -->
+    <div style="margin-top:72px;">
+      <div style="display:grid;grid-template-columns:300px 1fr;gap:56px;">
+        <div style="font-size:12px;letter-spacing:0.24em;text-transform:uppercase;color:#A88B4E;font-weight:600;padding-top:8px;">Taglines para el Hero<br><span style="color:#9C9277;font-weight:400;letter-spacing:0.04em;text-transform:none;font-size:13px;">3 opciones para la home</span></div>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div style="background:#FBF6EA;border:1px solid #E4DAC4;border-left:3px solid #A88B4E;border-radius:8px;padding:24px 28px;">
+            <div style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#A88B4E;font-weight:600;margin-bottom:8px;">Opción 1 · recomendada</div>
+            <p style="font-family:'Marcellus',serif;font-size:27px;color:#1A2230;">Pon a Cristo en el centro de tu hogar.</p>
+          </div>
+          <div style="background:#FBF6EA;border:1px solid #E4DAC4;border-left:3px solid #5E6B4A;border-radius:8px;padding:24px 28px;">
+            <div style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#5E6B4A;font-weight:600;margin-bottom:8px;">Opción 2</div>
+            <p style="font-family:'Marcellus',serif;font-size:27px;color:#1A2230;">Configura tu vida con Él. Forma tu familia.</p>
+          </div>
+          <div style="background:#FBF6EA;border:1px solid #E4DAC4;border-left:3px solid #B6603C;border-radius:8px;padding:24px 28px;">
+            <div style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#B6603C;font-weight:600;margin-bottom:8px;">Opción 3</div>
+            <p style="font-family:'Marcellus',serif;font-size:27px;color:#1A2230;">Esperanza, formación y fe para el hogar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 02 · PILARES DE VOZ ============== -->
+  <section id="voz" class="gr" style="scroll-margin-top:84px;background:#ECE3CF;padding:90px 40px;">
+    <div style="max-width:1240px;margin:0 auto;">
+      <div style="display:flex;align-items:baseline;gap:18px;border-bottom:1px solid #D3C6A9;padding-bottom:22px;margin-bottom:56px;">
+        <span style="font-family:'Marcellus',serif;font-size:22px;color:#A88B4E;">02</span>
+        <h2 style="font-family:'Marcellus',serif;font-size:34px;color:#1A2230;letter-spacing:0.02em;">Pilares de voz</h2>
+      </div>
+      <p style="font-size:17px;line-height:1.7;color:#4A4636;max-width:680px;margin-bottom:48px;">Cómo escribimos en lecciones, correos y copys de la web. El tono se sostiene en tensiones: cada virtud, sin su exceso.</p>
+
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:56px;">
+        <div style="background:#FBF6EA;border-radius:10px;padding:26px;border-top:3px solid #5E6B4A;">
+          <div style="font-family:'Marcellus',serif;font-size:20px;color:#1A2230;margin-bottom:8px;">Formativo, no frío</div>
+          <p style="font-size:14.5px;line-height:1.65;color:#5A5440;">Enseñamos con claridad y calidez. Traducimos lo teológico a la vida del hogar, con ejemplos concretos. Nunca jerga sin explicar.</p>
+        </div>
+        <div style="background:#FBF6EA;border-radius:10px;padding:26px;border-top:3px solid #B6603C;">
+          <div style="font-family:'Marcellus',serif;font-size:20px;color:#1A2230;margin-bottom:8px;">Esperanzado, no ingenuo</div>
+          <p style="font-size:14.5px;line-height:1.65;color:#5A5440;">Nombramos las dificultades reales de educar hoy y ofrecemos camino, no optimismo vacío. La esperanza nace de Cristo, no de eslóganes.</p>
+        </div>
+        <div style="background:#FBF6EA;border-radius:10px;padding:26px;border-top:3px solid #A88B4E;">
+          <div style="font-family:'Marcellus',serif;font-size:20px;color:#1A2230;margin-bottom:8px;">Católico, sin complejos</div>
+          <p style="font-size:14.5px;line-height:1.65;color:#5A5440;">Nombramos a Cristo, los santos y la liturgia con naturalidad y alegría. No diluimos la fe en lenguaje "neutro" para agradar.</p>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;">
+        <div style="background:#F4F7EE;border:1px solid #CDD6BC;border-radius:10px;padding:30px 32px;">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:18px;">
+            <span style="width:22px;height:22px;border-radius:50%;background:#5E6B4A;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;">✓</span>
+            <span style="font-family:'Marcellus',serif;font-size:19px;color:#3F4A30;">Decimos</span>
+          </div>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:13px;font-size:15px;line-height:1.55;color:#3F4631;">
+            <li>"Un camino sencillo para rezar en familia esta semana."</li>
+            <li>"Sabemos que estás cansado. Empieza por aquí."</li>
+            <li>"Lo aprendieron los santos; también tu hogar puede vivirlo."</li>
+            <li>Verbos cálidos y concretos: acompañar, cultivar, leer, rezar, conversar.</li>
+          </ul>
+        </div>
+        <div style="background:#F8EEE7;border:1px solid #E2C7B6;border-radius:10px;padding:30px 32px;">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:18px;">
+            <span style="width:22px;height:22px;border-radius:50%;background:#B6603C;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;">✕</span>
+            <span style="font-family:'Marcellus',serif;font-size:19px;color:#9A4B2C;">Evitamos</span>
+          </div>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:13px;font-size:15px;line-height:1.55;color:#6E4636;">
+            <li>"Optimiza tu engagement espiritual con nuestro contenido premium."</li>
+            <li>Academicismo sin traducir, citas latinas sin contexto.</li>
+            <li>Culpa, miedo o sermón. Tampoco sentimentalismo dulzón.</li>
+            <li>Jerga de marketing, anglicismos tecnológicos, urgencia falsa.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 03 · LOGOTIPO ============== -->
+  <section id="logo" style="scroll-margin-top:84px;max-width:1240px;margin:0 auto;padding:90px 40px;">
+    <div style="display:flex;align-items:baseline;gap:18px;border-bottom:1px solid #DDD2BB;padding-bottom:22px;margin-bottom:56px;">
+      <span style="font-family:'Marcellus',serif;font-size:22px;color:#A88B4E;">03</span>
+      <h2 style="font-family:'Marcellus',serif;font-size:34px;color:#1A2230;letter-spacing:0.02em;">El logotipo · El Lirio de San José</h2>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:64px;">
+      <div class="gr" style="background:linear-gradient(160deg,#1F2738,#161D2B);border-radius:14px;padding:70px;display:flex;align-items:center;justify-content:center;">
+        <svg viewBox="0 0 120 120" width="150" height="150" fill="none" stroke="#C9A85E" stroke-width="3.2" stroke-linecap="round"><circle cx="60" cy="60" r="52"></circle><path d="M60 64 C56 50 57 38 60 27 C63 38 64 50 60 64"></path><path d="M60 64 C51 57 43 49 38 40 C46 45 55 54 60 64"></path><path d="M60 64 C69 57 77 49 82 40 C74 45 65 54 60 64"></path><path d="M60 64 V99"></path><path d="M60 80 C53 78 48 73 46 66 C53 68 58 73 60 80"></path><path d="M60 89 C67 87 72 82 74 75 C67 77 62 82 60 89"></path></svg>
+      </div>
+      <div>
+        <div style="font-size:12px;letter-spacing:0.24em;text-transform:uppercase;color:#A88B4E;font-weight:600;margin-bottom:14px;">El símbolo</div>
+        <p style="font-size:17px;line-height:1.75;color:#3A3D44;margin-bottom:16px;">Un <b>lirio (azucena) de San José</b> dentro de un <b>emblema circular</b>: tres pétalos que se abren sobre un tallo esbelto con dos hojas, con aire para respirar dentro del círculo. Es el atributo de San José —patrón de los padres y de la familia— y signo de <b>pureza, paternidad fiel y entrega</b>; recuerda la vara florecida que lo señaló como custodio.</p>
+        <p style="font-size:17px;line-height:1.75;color:#3A3D44;">Bajo el cuidado de San José, la familia florece. Trazado monolínea y elegante, vive con dignidad en oro sobre noche, en una sola tinta o reducido a favicon. Tradición viva y claridad digital.</p>
+      </div>
+    </div>
+
+    <!-- lockups -->
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:18px;">
+      <div style="background:#FBF6EA;border:1px solid #E4DAC4;border-radius:10px;padding:40px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;min-height:230px;">
+        <svg viewBox="0 0 120 120" width="58" height="58" fill="none" stroke="#1A2230" stroke-width="3.4" stroke-linecap="round"><circle cx="60" cy="60" r="52"></circle><path d="M60 64 C56 50 57 38 60 27 C63 38 64 50 60 64"></path><path d="M60 64 C51 57 43 49 38 40 C46 45 55 54 60 64"></path><path d="M60 64 C69 57 77 49 82 40 C74 45 65 54 60 64"></path><path d="M60 64 V99"></path><path d="M60 80 C53 78 48 73 46 66 C53 68 58 73 60 80"></path><path d="M60 89 C67 87 72 82 74 75 C67 77 62 82 60 89"></path></svg>
+        <div style="text-align:center;">
+          <div style="font-family:'Marcellus',serif;font-size:24px;letter-spacing:0.1em;text-transform:uppercase;color:#1A2230;line-height:1.1;">Padres<br>Católicos</div>
+          <div style="height:1px;background:#A88B4E;margin:10px auto;width:60px;"></div>
+          <div style="font-size:9.5px;letter-spacing:0.28em;text-transform:uppercase;color:#8A7F62;font-weight:600;">Asociación</div>
+        </div>
+        <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#A89E82;font-weight:600;">Vertical · principal</div>
+      </div>
+      <div style="background:#FBF6EA;border:1px solid #E4DAC4;border-radius:10px;padding:40px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;min-height:230px;">
+        <div style="display:flex;align-items:center;gap:16px;">
+          <svg viewBox="0 0 120 120" width="48" height="48" fill="none" stroke="#1A2230" stroke-width="3.4" stroke-linecap="round"><circle cx="60" cy="60" r="52"></circle><path d="M60 64 C56 50 57 38 60 27 C63 38 64 50 60 64"></path><path d="M60 64 C51 57 43 49 38 40 C46 45 55 54 60 64"></path><path d="M60 64 C69 57 77 49 82 40 C74 45 65 54 60 64"></path><path d="M60 64 V99"></path><path d="M60 80 C53 78 48 73 46 66 C53 68 58 73 60 80"></path><path d="M60 89 C67 87 72 82 74 75 C67 77 62 82 60 89"></path></svg>
+          <div style="text-align:left;border-left:1px solid #D8CDB6;padding-left:16px;">
+            <div style="font-family:'Marcellus',serif;font-size:21px;letter-spacing:0.06em;text-transform:uppercase;color:#1A2230;line-height:1.05;">Padres<br>Católicos</div>
+          </div>
+        </div>
+        <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#A89E82;font-weight:600;">Horizontal · cabeceras</div>
+      </div>
+      <div class="gr" style="background:#1A2230;border-radius:10px;padding:40px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;min-height:230px;">
+        <svg viewBox="0 0 120 120" width="58" height="58" fill="none" stroke="#C9A85E" stroke-width="3.4" stroke-linecap="round"><circle cx="60" cy="60" r="52"></circle><path d="M60 64 C56 50 57 38 60 27 C63 38 64 50 60 64"></path><path d="M60 64 C51 57 43 49 38 40 C46 45 55 54 60 64"></path><path d="M60 64 C69 57 77 49 82 40 C74 45 65 54 60 64"></path><path d="M60 64 V99"></path><path d="M60 80 C53 78 48 73 46 66 C53 68 58 73 60 80"></path><path d="M60 89 C67 87 72 82 74 75 C67 77 62 82 60 89"></path></svg>
+        <div style="font-family:'Marcellus',serif;font-size:22px;letter-spacing:0.1em;text-transform:uppercase;color:#EDE6D6;text-align:center;line-height:1.1;">Padres<br>Católicos</div>
+        <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#7E8568;font-weight:600;">En negativo</div>
+      </div>
+    </div>
+
+    <!-- usos -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px;">
+      <div style="background:#F4F7EE;border:1px solid #CDD6BC;border-radius:10px;padding:28px 30px;">
+        <div style="font-family:'Marcellus',serif;font-size:17px;color:#3F4A30;margin-bottom:14px;">Usos correctos</div>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:9px;font-size:14.5px;line-height:1.5;color:#3F4631;">
+          <li>· Área de respeto mínima = altura del crismón de la cima a cada lado.</li>
+          <li>· Tamaño mínimo del símbolo: 24 px (favicon) / 40 px con texto.</li>
+          <li>· Oro sobre noche, tinta sobre pergamino, o blanco sobre oliva.</li>
+        </ul>
+      </div>
+      <div style="background:#F8EEE7;border:1px solid #E2C7B6;border-radius:10px;padding:28px 30px;">
+        <div style="font-family:'Marcellus',serif;font-size:17px;color:#9A4B2C;margin-bottom:14px;">Nunca</div>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:9px;font-size:14.5px;line-height:1.5;color:#6E4636;">
+          <li>· Deformar, inclinar o añadir sombras y degradados al símbolo.</li>
+          <li>· Recolorear fuera de la paleta ni colocar sobre fondos sin contraste.</li>
+          <li>· Sustituir la tipografía Marcellus del logotipo.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 04 · COLOR ============== -->
+  <section id="color" class="gr" style="scroll-margin-top:84px;background:#ECE3CF;padding:90px 40px;">
+    <div style="max-width:1240px;margin:0 auto;">
+      <div style="display:flex;align-items:baseline;gap:18px;border-bottom:1px solid #D3C6A9;padding-bottom:22px;margin-bottom:56px;">
+        <span style="font-family:'Marcellus',serif;font-size:22px;color:#A88B4E;">04</span>
+        <h2 style="font-family:'Marcellus',serif;font-size:34px;color:#1A2230;letter-spacing:0.02em;">Paleta de color</h2>
+      </div>
+
+      <!-- principals -->
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:18px;">
+        <div style="border-radius:12px;overflow:hidden;box-shadow:0 14px 30px -18px rgba(0,0,0,0.3);">
+          <div style="background:#1A2230;height:150px;"></div>
+          <div style="background:#FBF6EA;padding:20px 22px;">
+            <div style="font-family:'Marcellus',serif;font-size:19px;color:#1A2230;">Azul Noche</div>
+            <div style="font-size:12.5px;color:#8A7F62;font-weight:600;letter-spacing:0.04em;margin:4px 0 10px;">#1A2230 · primario</div>
+            <p style="font-size:13.5px;line-height:1.55;color:#5A5440;">Profundidad, silencio y solemnidad. Base de fondos inmersivos y del texto principal. La noche desde la que brilla la luz.</p>
+          </div>
+        </div>
+        <div style="border-radius:12px;overflow:hidden;box-shadow:0 14px 30px -18px rgba(0,0,0,0.3);">
+          <div style="background:#5E6B4A;height:150px;"></div>
+          <div style="background:#FBF6EA;padding:20px 22px;">
+            <div style="font-family:'Marcellus',serif;font-size:19px;color:#1A2230;">Oliva</div>
+            <div style="font-size:12.5px;color:#8A7F62;font-weight:600;letter-spacing:0.04em;margin:4px 0 10px;">#5E6B4A · secundario</div>
+            <p style="font-size:13.5px;line-height:1.55;color:#5A5440;">Vida, crecimiento y raíz (el olivo bíblico). Para subtítulos, etiquetas y acentos de calma. Naturaleza sobre lo sintético.</p>
+          </div>
+        </div>
+        <div style="border-radius:12px;overflow:hidden;box-shadow:0 14px 30px -18px rgba(0,0,0,0.3);">
+          <div class="gr" style="background:#A88B4E;height:150px;"></div>
+          <div style="background:#FBF6EA;padding:20px 22px;">
+            <div style="font-family:'Marcellus',serif;font-size:19px;color:#1A2230;">Oro Mate</div>
+            <div style="font-size:12.5px;color:#8A7F62;font-weight:600;letter-spacing:0.04em;margin:4px 0 10px;">#A88B4E · acento</div>
+            <p style="font-size:13.5px;line-height:1.55;color:#5A5440;">Lo sagrado y lo bello: oro litúrgico sin estridencia. Filetes, símbolo y detalles. Nunca para texto largo.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- secundarios + neutros -->
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:18px;">
+        <div style="background:#FBF6EA;border:1px solid #E4DAC4;border-radius:10px;padding:18px;">
+          <div style="background:#B6603C;height:64px;border-radius:6px;margin-bottom:12px;"></div>
+          <div style="font-weight:600;font-size:14px;color:#1A2230;">Terracota</div>
+          <div style="font-size:12px;color:#8A7F62;font-weight:600;">#B6603C · chispa</div>
+          <p style="font-size:12.5px;line-height:1.5;color:#6B6450;margin-top:6px;">Calidez y llamada a la acción. Muy puntual: botones, destacados.</p>
+        </div>
+        <div style="background:#FBF6EA;border:1px solid #E4DAC4;border-radius:10px;padding:18px;">
+          <div style="background:#F4EEE0;height:64px;border-radius:6px;margin-bottom:12px;border:1px solid #E4DAC4;"></div>
+          <div style="font-weight:600;font-size:14px;color:#1A2230;">Pergamino</div>
+          <div style="font-size:12px;color:#8A7F62;font-weight:600;">#F4EEE0 · fondo</div>
+          <p style="font-size:12.5px;line-height:1.5;color:#6B6450;margin-top:6px;">Lienzo cálido de la web. Papel, no blanco frío de pantalla.</p>
+        </div>
+        <div style="background:#FBF6EA;border:1px solid #E4DAC4;border-radius:10px;padding:18px;">
+          <div style="background:#ECE3CF;height:64px;border-radius:6px;margin-bottom:12px;border:1px solid #E4DAC4;"></div>
+          <div style="font-weight:600;font-size:14px;color:#1A2230;">Lino</div>
+          <div style="font-size:12px;color:#8A7F62;font-weight:600;">#ECE3CF · superficie</div>
+          <p style="font-size:12.5px;line-height:1.5;color:#6B6450;margin-top:6px;">Secciones alternas y tarjetas. Da ritmo sin romper la calma.</p>
+        </div>
+        <div style="background:#FBF6EA;border:1px solid #E4DAC4;border-radius:10px;padding:18px;">
+          <div style="background:#23272E;height:64px;border-radius:6px;margin-bottom:12px;"></div>
+          <div style="font-weight:600;font-size:14px;color:#1A2230;">Tinta</div>
+          <div style="font-size:12px;color:#8A7F62;font-weight:600;">#23272E · texto</div>
+          <p style="font-size:12.5px;line-height:1.5;color:#6B6450;margin-top:6px;">Cuerpo de texto sobre claro. Negro suavizado, nunca #000.</p>
+        </div>
+      </div>
+
+      <!-- accesibilidad -->
+      <div style="margin-top:32px;background:#FBF6EA;border-radius:12px;padding:30px 34px;border:1px solid #E4DAC4;">
+        <div style="font-size:12px;letter-spacing:0.24em;text-transform:uppercase;color:#A88B4E;font-weight:600;margin-bottom:18px;">Accesibilidad · contraste WCAG AA</div>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;">
+          <span style="background:#1A2230;color:#EDE6D6;padding:11px 18px;border-radius:7px;font-size:14px;">Pergamino sobre Noche — 13.6:1 ✓ AAA</span>
+          <span style="background:#F4EEE0;color:#23272E;padding:11px 18px;border-radius:7px;font-size:14px;border:1px solid #E4DAC4;">Tinta sobre Pergamino — 12.1:1 ✓ AAA</span>
+          <span style="background:#5E6B4A;color:#fff;padding:11px 18px;border-radius:7px;font-size:14px;">Blanco sobre Oliva — 4.9:1 ✓ AA</span>
+          <span style="background:#B6603C;color:#fff;padding:11px 18px;border-radius:7px;font-size:14px;">Blanco sobre Terracota — 4.6:1 ✓ AA</span>
+        </div>
+        <p style="font-size:13.5px;line-height:1.55;color:#6B6450;margin-top:16px;">El oro mate (#A88B4E) se reserva para elementos gráficos y texto de gran tamaño; no cumple AA como texto pequeño sobre claro.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 05 · TIPOGRAFÍA ============== -->
+  <section id="tipografia" style="scroll-margin-top:84px;max-width:1240px;margin:0 auto;padding:90px 40px;">
+    <div style="display:flex;align-items:baseline;gap:18px;border-bottom:1px solid #DDD2BB;padding-bottom:22px;margin-bottom:56px;">
+      <span style="font-family:'Marcellus',serif;font-size:22px;color:#A88B4E;">05</span>
+      <h2 style="font-family:'Marcellus',serif;font-size:34px;color:#1A2230;letter-spacing:0.02em;">Tipografía</h2>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:18px;">
+      <!-- Marcellus -->
+      <div style="background:#FBF6EA;border:1px solid #E4DAC4;border-radius:12px;padding:40px 44px;display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:center;">
+        <div>
+          <div style="font-family:'Marcellus',serif;font-size:64px;color:#1A2230;line-height:1;">Marcellus</div>
+          <div style="font-family:'Marcellus',serif;font-size:22px;letter-spacing:0.06em;color:#5E6B4A;margin-top:14px;">ABCDEFGHIJKLM · abcdefg · 1234567890</div>
+        </div>
+        <div style="border-left:1px solid #E4DAC4;padding-left:32px;">
+          <div style="font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#A88B4E;font-weight:600;margin-bottom:10px;">Display · títulos</div>
+          <p style="font-size:14px;line-height:1.6;color:#5A5440;">Capitales romanas inscripcionales: evocan la piedra, la lápida y el arte clásico. Para titulares, logo y números de sección. Úsala en mayúsculas o capitalizada, con <i>letter-spacing</i> 0.02–0.1em. Nunca para cuerpo.</p>
+        </div>
+      </div>
+
+      <!-- EB Garamond -->
+      <div style="background:#FBF6EA;border:1px solid #E4DAC4;border-radius:12px;padding:40px 44px;display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:center;">
+        <div>
+          <div style="font-family:'EB Garamond',serif;font-size:58px;color:#1A2230;line-height:1;">EB Garamond</div>
+          <div style="font-family:'EB Garamond',serif;font-style:italic;font-size:24px;color:#5E6B4A;margin-top:14px;">“La belleza salvará al mundo” — una serif con historia.</div>
+        </div>
+        <div style="border-left:1px solid #E4DAC4;padding-left:32px;">
+          <div style="font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#A88B4E;font-weight:600;margin-bottom:10px;">Editorial · citas</div>
+          <p style="font-size:14px;line-height:1.6;color:#5A5440;">Garamond humanista para introducciones, citas de la Escritura y los santos, y pasajes destacados. Su itálica aporta voz contemplativa. Tradición escrita, lectura larga.</p>
+        </div>
+      </div>
+
+      <!-- Public Sans -->
+      <div style="background:#FBF6EA;border:1px solid #E4DAC4;border-radius:12px;padding:40px 44px;display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:center;">
+        <div>
+          <div style="font-family:'Public Sans',sans-serif;font-weight:600;font-size:58px;color:#1A2230;line-height:1;">Public Sans</div>
+          <div style="font-family:'Public Sans',sans-serif;font-size:18px;color:#5E6B4A;margin-top:14px;">Pesos 300 · 400 · 500 · 600 · 700 — clara y neutra en pantalla.</div>
+        </div>
+        <div style="border-left:1px solid #E4DAC4;padding-left:32px;">
+          <div style="font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#A88B4E;font-weight:600;margin-bottom:10px;">Interfaz · cuerpo</div>
+          <p style="font-size:14px;line-height:1.6;color:#5A5440;">Sans neutra y altamente legible para el cuerpo de las lecciones, menús, botones y micro-copys. Sin personalidad que distraiga: deja brillar al contenido.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- escala -->
+    <div style="margin-top:32px;background:#1A2230;border-radius:12px;padding:40px 44px;color:#E7E0CF;">
+      <div style="font-size:12px;letter-spacing:0.24em;text-transform:uppercase;color:#9DA68C;font-weight:600;margin-bottom:26px;">Escala tipográfica · web</div>
+      <div style="display:flex;flex-direction:column;gap:0;">
+        <div style="display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid #2C3545;padding:14px 0;"><span style="font-family:'Marcellus',serif;font-size:46px;color:#F1EAD8;">Display</span><span style="font-size:13px;color:#9DA68C;font-family:'Public Sans';">Marcellus · 64–76px · titulares hero</span></div>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid #2C3545;padding:14px 0;"><span style="font-family:'Marcellus',serif;font-size:32px;color:#F1EAD8;">Título H2</span><span style="font-size:13px;color:#9DA68C;font-family:'Public Sans';">Marcellus · 34px · secciones</span></div>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid #2C3545;padding:14px 0;"><span style="font-family:'EB Garamond',serif;font-style:italic;font-size:24px;color:#F1EAD8;">Lead / cita</span><span style="font-size:13px;color:#9DA68C;font-family:'Public Sans';">EB Garamond italic · 22–30px</span></div>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid #2C3545;padding:14px 0;"><span style="font-family:'Public Sans';font-size:17px;color:#F1EAD8;">Cuerpo de texto</span><span style="font-size:13px;color:#9DA68C;font-family:'Public Sans';">Public Sans 400 · 17px / 1.7</span></div>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;padding:14px 0;"><span style="font-family:'Public Sans';font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#F1EAD8;font-weight:600;">Etiqueta / eyebrow</span><span style="font-size:13px;color:#9DA68C;font-family:'Public Sans';">Public Sans 600 · 12px · 0.22em</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 06 · IMÁGENES E ICONOGRAFÍA ============== -->
+  <section id="imagenes" class="gr" style="scroll-margin-top:84px;background:#ECE3CF;padding:90px 40px;">
+    <div style="max-width:1240px;margin:0 auto;">
+      <div style="display:flex;align-items:baseline;gap:18px;border-bottom:1px solid #D3C6A9;padding-bottom:22px;margin-bottom:56px;">
+        <span style="font-family:'Marcellus',serif;font-size:22px;color:#A88B4E;">06</span>
+        <h2 style="font-family:'Marcellus',serif;font-size:34px;color:#1A2230;letter-spacing:0.02em;">Imágenes e iconografía</h2>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:40px;">
+        <div style="background:#F4F7EE;border:1px solid #CDD6BC;border-radius:10px;padding:30px 32px;">
+          <div style="font-family:'Marcellus',serif;font-size:19px;color:#3F4A30;margin-bottom:14px;">Sí · la imagen que buscamos</div>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:11px;font-size:14.5px;line-height:1.55;color:#3F4631;">
+            <li>· <b>Arte clásico digitalizado</b>: pintura sacra, manuscritos, grabados.</li>
+            <li>· <b>Luz natural</b> y cálida; sombras suaves, hora dorada.</li>
+            <li>· <b>Texturas de papel</b>, lino, madera, encuadernación, tinta.</li>
+            <li>· <b>Escenas familiares reales</b>: leer juntos, rezar, la mesa, manos.</li>
+            <li>· Encuadres íntimos, con aire y silencio; tono documental honesto.</li>
+          </ul>
+        </div>
+        <div style="background:#F8EEE7;border:1px solid #E2C7B6;border-radius:10px;padding:30px 32px;">
+          <div style="font-family:'Marcellus',serif;font-size:19px;color:#9A4B2C;margin-bottom:14px;">No · lo que evitamos</div>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:11px;font-size:14.5px;line-height:1.55;color:#6E4636;">
+            <li>· Stock sintético, sonrisas posadas, "familias perfectas".</li>
+            <li>· Estética corporativa, azules tecnológicos, degradados neón.</li>
+            <li>· Iconos 3D, ilustraciones infantiloides o clipart religioso.</li>
+            <li>· Filtros saturados, HDR agresivo, collages recargados.</li>
+            <li>· Imágenes generadas que parezcan irreales o "demasiado limpias".</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- muestra de imágenes -->
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:48px;">
+        <div>
+          <image-slot id="bb-img-arte" style="width:100%;height:230px;display:block;" shape="rounded" radius="10" placeholder="Arte sacro clásico (pintura, manuscrito)"></image-slot>
+          <p style="font-size:12.5px;color:#6B6450;margin-top:8px;text-align:center;">Arte clásico digitalizado</p>
+        </div>
+        <div>
+          <image-slot id="bb-img-hogar" style="width:100%;height:230px;display:block;" shape="rounded" radius="10" placeholder="Familia leyendo · luz natural"></image-slot>
+          <p style="font-size:12.5px;color:#6B6450;margin-top:8px;text-align:center;">Escena de hogar real</p>
+        </div>
+        <div>
+          <image-slot id="bb-img-papel" style="width:100%;height:230px;display:block;" shape="rounded" radius="10" placeholder="Detalle: libro, papel, tinta"></image-slot>
+          <p style="font-size:12.5px;color:#6B6450;margin-top:8px;text-align:center;">Textura y materia</p>
+        </div>
+      </div>
+
+      <!-- iconografía -->
+      <div style="background:#FBF6EA;border:1px solid #E4DAC4;border-radius:12px;padding:36px 40px;">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px;margin-bottom:28px;">
+          <div style="font-family:'Marcellus',serif;font-size:20px;color:#1A2230;">Iconografía monolínea</div>
+          <p style="font-size:13.5px;color:#6B6450;max-width:520px;">Trazo de 1.6px, esquinas suaves, geometría sobria. Un solo color (tinta, oliva u oro). Acompañan, no decoran de más.</p>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:14px;">
+          <div style="background:#F4EEE0;border-radius:10px;padding:22px 0;display:flex;flex-direction:column;align-items:center;gap:12px;">
+            <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#1A2230" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h7a3 3 0 0 1 2 1 3 3 0 0 1 2-1h7v13h-7a2 2 0 0 0-2 1 2 2 0 0 0-2-1H3z"></path><path d="M12 6v13"></path></svg>
+            <span style="font-size:12px;color:#5A5440;">Lectura</span>
+          </div>
+          <div style="background:#F4EEE0;border-radius:10px;padding:22px 0;display:flex;flex-direction:column;align-items:center;gap:12px;">
+            <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#1A2230" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"></path><path d="M8 6H6"></path><path d="M3 21h18"></path><path d="M5 21V9l7-4 7 4v12"></path><path d="M9 21v-5h6v5"></path></svg>
+            <span style="font-size:12px;color:#5A5440;">Hogar</span>
+          </div>
+          <div style="background:#F4EEE0;border-radius:10px;padding:22px 0;display:flex;flex-direction:column;align-items:center;gap:12px;">
+            <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#1A2230" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"></path><path d="M7 8h10"></path><path d="M9 21h6"></path></svg>
+            <span style="font-size:12px;color:#5A5440;">Fe</span>
+          </div>
+          <div style="background:#F4EEE0;border-radius:10px;padding:22px 0;display:flex;flex-direction:column;align-items:center;gap:12px;">
+            <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#1A2230" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>
+            <span style="font-size:12px;color:#5A5440;">Familia</span>
+          </div>
+          <div style="background:#F4EEE0;border-radius:10px;padding:22px 0;display:flex;flex-direction:column;align-items:center;gap:12px;">
+            <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#1A2230" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C7 17 4 13 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 4-3 8-8 12z"></path></svg>
+            <span style="font-size:12px;color:#5A5440;">Amor</span>
+          </div>
+          <div style="background:#F4EEE0;border-radius:10px;padding:22px 0;display:flex;flex-direction:column;align-items:center;gap:12px;">
+            <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#1A2230" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"></path></svg>
+            <span style="font-size:12px;color:#5A5440;">Esperanza</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 07 · EXPERIENCIA DEL ESTUDIANTE ============== -->
+  <section id="ux" style="scroll-margin-top:84px;max-width:1240px;margin:0 auto;padding:90px 40px;">
+    <div style="display:flex;align-items:baseline;gap:18px;border-bottom:1px solid #DDD2BB;padding-bottom:22px;margin-bottom:20px;">
+      <span style="font-family:'Marcellus',serif;font-size:22px;color:#A88B4E;">07</span>
+      <h2 style="font-family:'Marcellus',serif;font-size:34px;color:#1A2230;letter-spacing:0.02em;">Experiencia del estudiante</h2>
+    </div>
+    <p style="font-size:17px;line-height:1.7;color:#3A3D44;max-width:680px;margin-bottom:56px;">Directrices para los componentes del portal. El entorno de estudio debe ser limpio, sereno y estéticamente elevado: que el padre se sienta acogido, no abrumado.</p>
+
+    <!-- Tarjetas de curso -->
+    <div style="margin-bottom:72px;">
+      <div style="font-size:12px;letter-spacing:0.24em;text-transform:uppercase;color:#A88B4E;font-weight:600;margin-bottom:8px;">7.1 · Tarjetas y miniaturas de cursos</div>
+      <h3 style="font-family:'Marcellus',serif;font-size:25px;color:#1A2230;margin-bottom:28px;">Portadas que invitan, no que gritan</h3>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;">
+        <!-- card 1 -->
+        <div style="background:#FBF6EA;border-radius:14px;overflow:hidden;box-shadow:0 18px 38px -22px rgba(26,34,48,0.4);border:1px solid #EADFC8;">
+          <div style="position:relative;">
+            <image-slot id="bb-course-1" style="width:100%;height:185px;display:block;" shape="rect" placeholder="Imagen del curso (arte / hogar)"></image-slot>
+            <span style="position:absolute;top:14px;left:14px;background:rgba(26,34,48,0.85);color:#E7E0CF;font-size:10.5px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;padding:6px 12px;border-radius:30px;">Sagrada Escritura</span>
+          </div>
+          <div style="padding:22px 24px 26px;">
+            <h4 style="font-family:'Marcellus',serif;font-size:21px;color:#1A2230;line-height:1.2;margin-bottom:8px;">Leer la Biblia en familia</h4>
+            <p style="font-size:13.5px;line-height:1.6;color:#6B6450;margin-bottom:18px;">Un itinerario para que la Palabra vuelva a la mesa del hogar.</p>
+            <div style="display:flex;align-items:center;justify-content:space-between;border-top:1px solid #EADFC8;padding-top:14px;">
+              <span style="font-size:12.5px;color:#5E6B4A;font-weight:600;">8 lecciones · 2 h</span>
+              <span style="font-family:'Marcellus',serif;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:#A88B4E;">Empezar →</span>
+            </div>
+          </div>
+        </div>
+        <!-- card 2 -->
+        <div style="background:#FBF6EA;border-radius:14px;overflow:hidden;box-shadow:0 18px 38px -22px rgba(26,34,48,0.4);border:1px solid #EADFC8;">
+          <div style="position:relative;">
+            <image-slot id="bb-course-2" style="width:100%;height:185px;display:block;" shape="rect" placeholder="Imagen del curso"></image-slot>
+            <span style="position:absolute;top:14px;left:14px;background:rgba(94,107,74,0.92);color:#F4EFE2;font-size:10.5px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;padding:6px 12px;border-radius:30px;">Educación</span>
+          </div>
+          <div style="padding:22px 24px 26px;">
+            <h4 style="font-family:'Marcellus',serif;font-size:21px;color:#1A2230;line-height:1.2;margin-bottom:8px;">Educar ante las pantallas</h4>
+            <p style="font-size:13.5px;line-height:1.6;color:#6B6450;margin-bottom:18px;">Criterio sereno para acompañar a los hijos en la era digital.</p>
+            <div style="display:flex;align-items:center;justify-content:space-between;border-top:1px solid #EADFC8;padding-top:14px;">
+              <span style="font-size:12.5px;color:#5E6B4A;font-weight:600;">6 lecciones · 1.5 h</span>
+              <span style="font-family:'Marcellus',serif;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:#A88B4E;">Empezar →</span>
+            </div>
+          </div>
+        </div>
+        <!-- card 3 -->
+        <div style="background:#FBF6EA;border-radius:14px;overflow:hidden;box-shadow:0 18px 38px -22px rgba(26,34,48,0.4);border:1px solid #EADFC8;">
+          <div style="position:relative;">
+            <image-slot id="bb-course-3" style="width:100%;height:185px;display:block;" shape="rect" placeholder="Imagen del curso"></image-slot>
+            <span style="position:absolute;top:14px;left:14px;background:rgba(182,96,60,0.92);color:#F4EFE2;font-size:10.5px;letter-spacing:0.18em;text-transform:uppercase;font-weight:600;padding:6px 12px;border-radius:30px;">Vida interior</span>
+          </div>
+          <div style="padding:22px 24px 26px;">
+            <h4 style="font-family:'Marcellus',serif;font-size:21px;color:#1A2230;line-height:1.2;margin-bottom:8px;">Rezar como matrimonio</h4>
+            <p style="font-size:13.5px;line-height:1.6;color:#6B6450;margin-bottom:18px;">Hábitos sencillos para poner a Dios en el centro de la pareja.</p>
+            <div style="display:flex;align-items:center;justify-content:space-between;border-top:1px solid #EADFC8;padding-top:14px;">
+              <span style="font-size:12.5px;color:#5E6B4A;font-weight:600;">5 lecciones · 1 h</span>
+              <span style="font-family:'Marcellus',serif;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:#A88B4E;">Empezar →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="background:#ECE3CF;border-radius:10px;padding:20px 26px;margin-top:22px;font-size:13.5px;line-height:1.6;color:#5A5440;">
+        <b style="color:#1A2230;">Anatomía:</b> imagen 16:9 (arte o escena real) · etiqueta de categoría con color de pilar · título en Marcellus · descripción de 1 línea · pie con duración (oliva) y CTA en oro. Radio 14px, sombra suave difusa, borde lino sutil. Sin sombras duras ni gradientes chillones.
+      </div>
+    </div>
+
+    <!-- Descargables -->
+    <div style="margin-bottom:72px;">
+      <div style="font-size:12px;letter-spacing:0.24em;text-transform:uppercase;color:#A88B4E;font-weight:600;margin-bottom:8px;">7.2 · Materiales descargables</div>
+      <h3 style="font-family:'Marcellus',serif;font-size:25px;color:#1A2230;margin-bottom:28px;">Cuadernos que dan gusto imprimir</h3>
+      <div style="display:grid;grid-template-columns:340px 1fr;gap:40px;align-items:center;">
+        <!-- cover mock -->
+        <div class="gr" style="background:#1A2230;border-radius:6px;padding:38px 34px;aspect-ratio:3/4;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 26px 50px -24px rgba(26,34,48,0.6);position:relative;overflow:hidden;">
+          <div style="border:1px solid rgba(201,168,94,0.45);border-radius:3px;position:absolute;inset:14px;pointer-events:none;"></div>
+          <div style="text-align:center;position:relative;z-index:1;">
+            <div style="font-size:10px;letter-spacing:0.3em;text-transform:uppercase;color:#9DA68C;font-weight:600;">Padres Católicos · Cuaderno</div>
+          </div>
+          <div style="text-align:center;position:relative;z-index:1;">
+            <svg viewBox="0 0 120 120" width="50" height="50" fill="none" stroke="#C9A85E" stroke-width="3.4" stroke-linecap="round" style="margin-bottom:20px;"><circle cx="60" cy="60" r="52"></circle><path d="M60 64 C56 50 57 38 60 27 C63 38 64 50 60 64"></path><path d="M60 64 C51 57 43 49 38 40 C46 45 55 54 60 64"></path><path d="M60 64 C69 57 77 49 82 40 C74 45 65 54 60 64"></path><path d="M60 64 V99"></path><path d="M60 80 C53 78 48 73 46 66 C53 68 58 73 60 80"></path><path d="M60 89 C67 87 72 82 74 75 C67 77 62 82 60 89"></path></svg>
+            <h4 style="font-family:'Marcellus',serif;font-size:28px;color:#F4EFE2;line-height:1.15;letter-spacing:0.03em;">Diario de<br>gratitud</h4>
+            <div style="width:30px;height:1px;background:#C9A85E;margin:16px auto;"></div>
+            <p style="font-family:'EB Garamond',serif;font-style:italic;font-size:16px;color:#CFC79F;">para el hogar cristiano</p>
+          </div>
+          <div style="text-align:center;position:relative;z-index:1;font-size:10px;letter-spacing:0.24em;text-transform:uppercase;color:#7E8568;font-weight:600;">Para imprimir en casa</div>
+        </div>
+        <div>
+          <p style="font-size:16px;line-height:1.75;color:#3A3D44;margin-bottom:22px;">Libros de trabajo, guías y cuadernos pensados para imprimir en casa y convivir con la línea editorial física (el <i>Diario de gratitud</i> ya en Amazon). El objeto descargado debe sentirse tan cuidado como un libro impreso.</p>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:13px;font-size:14.5px;line-height:1.55;color:#4A4636;">
+            <li style="display:flex;gap:12px;"><span style="color:#A88B4E;font-weight:700;">·</span> <span><b>Formato A4 / Carta</b>, márgenes amplios, pensado para tinta económica (fondos claros, no a sangre).</span></li>
+            <li style="display:flex;gap:12px;"><span style="color:#A88B4E;font-weight:700;">·</span> <span><b>Portada con marco dorado</b> y el monte sobre noche; interior en pergamino con tipografía editorial.</span></li>
+            <li style="display:flex;gap:12px;"><span style="color:#A88B4E;font-weight:700;">·</span> <span><b>Espacio para escribir a mano</b>: líneas suaves, preguntas, calendarios. La belleza invita a usarlo.</span></li>
+            <li style="display:flex;gap:12px;"><span style="color:#A88B4E;font-weight:700;">·</span> <span>Pie de página discreto con el logotipo y la web. Numeración en Marcellus.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reproductor / lección -->
+    <div>
+      <div style="font-size:12px;letter-spacing:0.24em;text-transform:uppercase;color:#A88B4E;font-weight:600;margin-bottom:8px;">7.3 · Reproductor y espacio de lección</div>
+      <h3 style="font-family:'Marcellus',serif;font-size:25px;color:#1A2230;margin-bottom:28px;">Un entorno sin distracciones</h3>
+      <div class="gr" style="background:#161D2B;border-radius:14px;padding:26px;box-shadow:0 26px 50px -26px rgba(0,0,0,0.5);">
+        <div style="display:grid;grid-template-columns:1fr 290px;gap:22px;">
+          <!-- player -->
+          <div>
+            <div style="position:relative;border-radius:10px;overflow:hidden;background:#0E1420;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;">
+              <image-slot id="bb-lesson" style="position:absolute;inset:0;width:100%;height:100%;display:block;" shape="rect" placeholder="Fotograma de la lección"></image-slot>
+              <div style="position:relative;z-index:1;width:66px;height:66px;border-radius:50%;background:rgba(244,239,226,0.92);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(0,0,0,0.4);">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="#1A2230"><path d="M8 5v14l11-7z"></path></svg>
+              </div>
+            </div>
+            <!-- controls -->
+            <div style="display:flex;align-items:center;gap:14px;margin-top:14px;color:#C9C3B2;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="#E7E0CF"><path d="M8 5v14l11-7z"></path></svg>
+              <div style="flex:1;height:4px;border-radius:3px;background:#2C3545;position:relative;"><div style="position:absolute;left:0;top:0;height:100%;width:38%;border-radius:3px;background:#A88B4E;"></div><div style="position:absolute;left:38%;top:50%;transform:translate(-50%,-50%);width:11px;height:11px;border-radius:50%;background:#C9A85E;"></div></div>
+              <span style="font-size:12px;font-variant-numeric:tabular-nums;">12:04 / 31:50</span>
+            </div>
+            <h4 style="font-family:'Marcellus',serif;font-size:23px;color:#F4EFE2;margin-top:24px;">Lección 3 · La oración de la mañana</h4>
+            <p style="font-family:'EB Garamond',serif;font-size:18px;line-height:1.6;color:#C9C3B2;margin-top:10px;max-width:560px;">“Al despertar, lo primero: levantar el corazón. Antes que el móvil, una palabra a Dios.” Texto de lección en serif, ancho de lectura cómodo, fondo noche para descansar la vista.</p>
+          </div>
+          <!-- syllabus -->
+          <div style="background:#1F2738;border-radius:10px;padding:22px;">
+            <div style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#9DA68C;font-weight:600;margin-bottom:18px;">Contenido del curso</div>
+            <div style="display:flex;flex-direction:column;gap:4px;">
+              <div style="display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:7px;background:#2A3346;color:#E7E0CF;">
+                <span style="width:20px;height:20px;border-radius:50%;border:1px solid #5E6B4A;background:#5E6B4A;color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;">✓</span>
+                <span style="font-size:13.5px;">1 · Poner a Dios primero</span>
+              </div>
+              <div style="display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:7px;background:#2A3346;color:#E7E0CF;">
+                <span style="width:20px;height:20px;border-radius:50%;border:1px solid #5E6B4A;background:#5E6B4A;color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;">✓</span>
+                <span style="font-size:13.5px;">2 · El silencio del hogar</span>
+              </div>
+              <div style="display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:7px;background:rgba(201,168,94,0.14);color:#F4EFE2;border:1px solid rgba(201,168,94,0.4);">
+                <span style="width:20px;height:20px;border-radius:50%;border:1px solid #C9A85E;color:#C9A85E;display:flex;align-items:center;justify-content:center;font-size:10px;">▸</span>
+                <span style="font-size:13.5px;font-weight:600;">3 · La oración de la mañana</span>
+              </div>
+              <div style="display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:7px;color:#9DA68C;">
+                <span style="width:20px;height:20px;border-radius:50%;border:1px solid #3A4356;display:flex;align-items:center;justify-content:center;font-size:11px;">4</span>
+                <span style="font-size:13.5px;">Conversar en familia</span>
+              </div>
+              <div style="display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:7px;color:#9DA68C;">
+                <span style="width:20px;height:20px;border-radius:50%;border:1px solid #3A4356;display:flex;align-items:center;justify-content:center;font-size:11px;">5</span>
+                <span style="font-size:13.5px;">Descansar en Dios</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px;">
+        <div style="background:#ECE3CF;border-radius:10px;padding:20px 22px;"><div style="font-family:'Marcellus',serif;font-size:16px;color:#1A2230;margin-bottom:6px;">Fondo noche</div><p style="font-size:13px;line-height:1.55;color:#5A5440;">El espacio de lección usa azul noche para concentrar y descansar la vista. Nada de blancos brillantes.</p></div>
+        <div style="background:#ECE3CF;border-radius:10px;padding:20px 22px;"><div style="font-family:'Marcellus',serif;font-size:16px;color:#1A2230;margin-bottom:6px;">Una sola acción</div><p style="font-size:13px;line-height:1.55;color:#5A5440;">Cada pantalla, un foco. Reproductor limpio, sin recomendaciones ni publicidad que dispersen.</p></div>
+        <div style="background:#ECE3CF;border-radius:10px;padding:20px 22px;"><div style="font-family:'Marcellus',serif;font-size:16px;color:#1A2230;margin-bottom:6px;">Texto que se lee</div><p style="font-size:13px;line-height:1.55;color:#5A5440;">Notas y transcripción en EB Garamond, ancho cómodo (~60 caracteres), para la lectura larga.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="gr" style="background:linear-gradient(180deg,#1B2418,#161D2B);color:#C9C3B2;padding:80px 40px 56px;text-align:center;">
+    <svg viewBox="0 0 120 120" width="48" height="48" fill="none" stroke="#C9A85E" stroke-width="3.4" stroke-linecap="round" style="margin-bottom:24px;"><circle cx="60" cy="60" r="52"></circle><path d="M60 64 C56 50 57 38 60 27 C63 38 64 50 60 64"></path><path d="M60 64 C51 57 43 49 38 40 C46 45 55 54 60 64"></path><path d="M60 64 C69 57 77 49 82 40 C74 45 65 54 60 64"></path><path d="M60 64 V99"></path><path d="M60 80 C53 78 48 73 46 66 C53 68 58 73 60 80"></path><path d="M60 89 C67 87 72 82 74 75 C67 77 62 82 60 89"></path></svg>
+    <p style="font-family:'EB Garamond',serif;font-style:italic;font-size:24px;color:#E7E0CF;max-width:620px;margin:0 auto 30px;line-height:1.5;">“Lo que cambia un corazón no es una técnica, sino un encuentro con Cristo.”</p>
+    <div style="display:flex;gap:26px;justify-content:center;flex-wrap:wrap;font-size:11.5px;letter-spacing:0.2em;text-transform:uppercase;color:#7E8568;font-weight:600;margin-bottom:30px;">
+      <span>Belleza de la fe</span><span style="color:#3A4356;">·</span><span>Tradición viva</span><span style="color:#3A4356;">·</span><span>Educación humanística</span><span style="color:#3A4356;">·</span><span>Esperanza</span>
+    </div>
+    <div style="font-size:12px;color:#5C6450;letter-spacing:0.06em;">Asociación de Padres Católicos · Manual de marca v1.0 · 2026</div>
+  </footer>
+
+</div>
+</x-dc>
+</body>
+</html>
